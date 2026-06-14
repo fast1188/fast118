@@ -48,3 +48,12 @@
 ---
 
 <sub>🤖 Building tools that solve real AI workflow pain points. All projects MIT licensed.</sub>
+
+
+## 💬 联系
+
+扫码加微信群（AI 工具使用 / 提 issue / 需求讨论）：
+
+![微信群](assets/wechat-qr.png)
+
+或提 [GitHub Issue](https://github.com/fast118/fast118/issues)
