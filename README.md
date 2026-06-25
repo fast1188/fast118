@@ -10,13 +10,13 @@
 
 | 项目 | 描述 | 最新版 | 链接 |
 |------|------|--------|------|
-| **🛡️ ai-agent-skills** | 13 个跨 AI 工具的 Skills 集合 (Claude Code / Codex / Cursor / OpenClaw / Hermes) | **v2.2** | [GitHub](https://github.com/fast118/ai-agent-skills) / [Gitee](https://gitee.com/wudijia2026/ai-agent-skills) |
-| **💻 codex-pp** | 国产化 AI 编程 CLI (多模型 / 国内直连 / 持久化记忆 / Skill 联动) | **v0.4.1** | [GitHub](https://github.com/fast118/codex-pp) / [Gitee](https://gitee.com/wudijia2026/codex-pp) |
-| **🖥️ cc-switch** | 国产化 AI 工具桌面 GUI 切换器 (tkinter 零依赖) | v0.1.0 | [GitHub](https://github.com/fast118/cc-switch) / [Gitee](https://gitee.com/wudijia2026/cc-switch) |
-| **🔀 free-ai-router** | 多 AI 后端链式 fallback 路由器 (GitHub Models / Gemini / Groq / OpenRouter) | - | [GitHub](https://github.com/fast118/free-ai-router) / [Gitee](https://gitee.com/wudijia2026/free-ai-router) |
-| **🌐 free-ai-router-webui** | 上面那个的 Web 可视化演示 (GitHub Pages) | - | [Demo](https://fast118.github.io/free-ai-router-webui/) |
-| **📊 console** | 统一控制台 (5 个项目 + 1 个 API 业务的总入口) | - | [Demo](https://fast118.github.io/console/) / [GitHub](https://github.com/fast118/console) |
-| **🤖 feishu-bot** | 飞书机器人 demo (openclaw / hermes 网关) | v0.1.0 | [GitHub](https://github.com/fast118/feishu-bot) / [Gitee](https://gitee.com/wudijia2026/feishu-bot) |
+| **🛡️ ai-agent-skills** | 13 个跨 AI 工具的 Skills 集合 (Claude Code / Codex / Cursor / OpenClaw / Hermes) | **v2.2** | [GitHub](https://github.com/fast1188/ai-agent-skills) / [Gitee](https://gitee.com/wudijia2026/ai-agent-skills) |
+| **💻 codex-pp** | 国产化 AI 编程 CLI (多模型 / 国内直连 / 持久化记忆 / Skill 联动) | **v0.4.1** | [GitHub](https://github.com/fast1188/codex-pp) / [Gitee](https://gitee.com/wudijia2026/codex-pp) |
+| **🖥️ cc-switch** | 国产化 AI 工具桌面 GUI 切换器 (tkinter 零依赖) | v0.1.0 | [GitHub](https://github.com/fast1188/cc-switch) / [Gitee](https://gitee.com/wudijia2026/cc-switch) |
+| **🔀 free-ai-router** | 多 AI 后端链式 fallback 路由器 (GitHub Models / Gemini / Groq / OpenRouter) | - | [GitHub](https://github.com/fast1188/free-ai-router) / [Gitee](https://gitee.com/wudijia2026/free-ai-router) |
+| **🌐 free-ai-router-webui** | 上面那个的 Web 可视化演示 (GitHub Pages) | - | [Demo](https://fast1188.github.io/free-ai-router-webui/) |
+| **📊 console** | 统一控制台 (5 个项目 + 1 个 API 业务的总入口) | - | [Demo](https://fast1188.github.io/console/) / [GitHub](https://github.com/fast1188/console) |
+| **🤖 feishu-bot** | 飞书机器人 demo (openclaw / hermes 网关) | v0.1.0 | [GitHub](https://github.com/fast1188/feishu-bot) / [Gitee](https://gitee.com/wudijia2026/feishu-bot) |
 
 ---
 
@@ -33,15 +33,15 @@
 
 ## 📊 GitHub Stats
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=fast118&show_icons=true&theme=tokyonight&hide_border=true)
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=fast1188&show_icons=true&theme=tokyonight&hide_border=true)
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=fast118&layout=compact&theme=tokyonight&hide_border=true)
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=fast1188&layout=compact&theme=tokyonight&hide_border=true)
 
 ---
 
 ## 🤝 Connect
 
-- 💼 GitHub: [@fast118](https://github.com/fast118)
+- 💼 GitHub: [@fast1188](https://github.com/fast1188)
 - 🇨🇳 Gitee: [@wudijia2026](https://gitee.com/wudijia2026)
 - 💬 WeChat 群: 见各项目 README
 
@@ -56,4 +56,4 @@
 
 ![微信群](assets/wechat-qr.png)
 
-或提 [GitHub Issue](https://github.com/fast118/fast118/issues)
+或提 [GitHub Issue](https://github.com/fast1188/fast118/issues)
